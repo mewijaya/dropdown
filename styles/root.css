@@ -1,0 +1,28 @@
+:root {
+  --bg-color: #ffffff;
+
+  --font-family: "Montserrat", sans-serif;
+  --font-weight: 400;
+  --font-size: 14px;
+  --text-color: #1f2128;
+
+  --line-grey: #eeeeee;
+  --line-grey-secondary: #cdcdcd;
+  --line-grey-tertiary: #bdbdbd;
+
+  --check-grey: #878787;
+  --check-grey-secondary: #e3e3e3;
+  --check-blue: #2469f6;
+  --check-blue-secondary: #5087f8;
+  --check-white: #ffffff;
+
+  --website-orange: #ffce22;
+  --website-orange-secondary: #ffd84d;
+
+  --gap: 10px;
+
+  /* --border-color: #EEEEEE;
+    --input-border-color: #CDCDCD;
+    --input-border-color-hover: #878787;
+     */
+}
